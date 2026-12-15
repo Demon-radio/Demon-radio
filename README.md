@@ -6,11 +6,12 @@
 
 </div>
 
-## 🔥 Featured
+## 🔥 Featured work
 
-[![Bemora](https://github-readme-stats.vercel.app/api/pin/?username=Demon-radio&repo=Bemora.lol&theme=tokyonight)](https://github.com/Demon-radio/Bemora.lol)
-
-**[bemora](https://github.com/Demon-radio/Bemora.lol)** — one consistent interface for 100+ APIs, plugins, CLI, and MCP tools for AI agents. Install with `npm install bemora@alpha`.
+- **[bemora](https://github.com/Demon-radio/Bemora.lol)** — one interface for 157 providers, 548 methods, plugins, a CLI, and MCP tools for AI agents.
+- **[BMO Format](https://github.com/Demon-radio/bmo-format)** — an open binary document format with Python, Rust, and JavaScript implementations, converters, and conformance tests.
+- **[Mox Store](https://github.com/Demon-radio/mox-store)** — a static digital-services storefront built with Next.js and designed for GitHub Pages.
+- **[BMO by Bemora](https://github.com/Demon-radio/BMO-by-Bemora)** — a Godot desktop pet with an offline, non-repeating music player.
 
 ## 🛠 Stack
 
