@@ -18,6 +18,11 @@
 - **[bmo-format](https://github.com/Demon-radio/bmo-format)** — BMO binary document format, reference implementations, and conformance tools.
 - **[BMO-by-Bemora](https://github.com/Demon-radio/BMO-by-Bemora)** — BMO desktop pet built with Godot 4.3.
 
+## 🔗 Connect
+
+- 🌐 [Crossfire.wiki](https://Crossfire.wiki)
+- 📦 [bemora on npm](https://www.npmjs.com/package/bemora)
+
 ## 🛠 Stack
 
 ![Node.js](https://img.shields.io/badge/Node.js-22-339933?style=for-the-badge&logo=node.js&logoColor=white)
