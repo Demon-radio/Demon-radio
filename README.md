@@ -12,6 +12,12 @@
 
 **[bemora](https://github.com/Demon-radio/Bemora.lol)** — one consistent interface for 100+ APIs, plugins, CLI, and MCP tools for AI agents. Install with `npm install bemora@alpha`.
 
+## 📦 Public Projects
+
+- **[bemora](https://github.com/Demon-radio/Bemora.lol)** — one consistent interface for 100+ APIs, plugins, CLI, and MCP tools for AI agents.
+- **[bmo-format](https://github.com/Demon-radio/bmo-format)** — BMO binary document format, reference implementations, and conformance tools.
+- **[BMO-by-Bemora](https://github.com/Demon-radio/BMO-by-Bemora)** — BMO desktop pet built with Godot 4.3.
+
 ## 🛠 Stack
 
 ![Node.js](https://img.shields.io/badge/Node.js-22-339933?style=for-the-badge&logo=node.js&logoColor=white)
