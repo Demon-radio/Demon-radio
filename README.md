@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6366f1,100:8b5cf6&height=180&section=header&text=Demon%20Radio&fontSize=64&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=APIs%20%C2%B7%20Plugins%20%C2%B7%20AI%20Agents&descAlignY=60&descSize=18" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6366f1,100:8b5cf6&height=180&section=header&text=Demon%20Radio&fontSize=64&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=APIs%20%C2%B7%20Plugins%20%C2%B7%20AI%20Agents&descAlignY=60&descSize=18" alt="Demon Radio — APIs, Plugins, AI Agents" width="100%" />
 
 [![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&pause=1000&color=8B5CF6&center=true&vCenter=true&width=600&lines=I+build+one+interface+for+100%2B+APIs;Maintainer+of+bemora;Open+source%2C+alpha+and+proud)](https://github.com/Demon-radio/Bemora.lol)
 
@@ -33,6 +33,6 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6366f1,100:8b5cf6&height=120&section=footer" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6366f1,100:8b5cf6&height=120&section=footer" alt="" width="100%" />
 
 </div>
